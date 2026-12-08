@@ -23,9 +23,19 @@ export default async function Home() {
   // If there's an error (e.g., tables not created yet), use fallback data
   const skills = skillsData && skillsData.length > 0 ? skillsData : fallbackSkills;
   
-  // Need to map the local DB schema to the Supabase schema in case of fallback
+  // Need to map the local DB schema to the Supabase schema in case of fallback,
+  // and ensure stale Supabase placeholder '#' links or old project titles are normalized.
   const projects = projectsData && projectsData.length > 0 
-    ? projectsData 
+    ? projectsData.map((p, idx) => {
+        const fallback = fallbackProjects[p.order_index ? p.order_index - 1 : idx];
+        const isOldCropTitle = p.title === "AI-Based Crop Suitability (Ongoing)";
+        return {
+          ...p,
+          title: isOldCropTitle && fallback ? fallback.title : p.title,
+          live_url: p.live_url && p.live_url !== "#" ? p.live_url : (fallback?.liveUrl || ""),
+          github_url: p.github_url && p.github_url !== "#" ? p.github_url : (fallback?.githubUrl || ""),
+        };
+      })
     : fallbackProjects.map(p => ({
         ...p,
         image_url: p.image,

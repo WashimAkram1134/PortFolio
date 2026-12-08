@@ -43,12 +43,12 @@ export const skills: Skill[] = [
 export const projects: Project[] = [
   {
     id: "1",
-    title: "AI-Based Crop Suitability (Ongoing)",
+    title: "CropOutlook",
     description: "Predicting crop suitability using GIS, Remote Sensing and Historical Agricultural Data.",
     image: "/images/ai based crop suitability.png",
     techStack: ["Python", "ML", "GIS", "Remote Sensing"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://bangladesh-crop-outlook.vercel.app/",
+    githubUrl: "",
     isFeatured: true
   },
   {
@@ -57,8 +57,8 @@ export const projects: Project[] = [
     description: "A university collaboration platform with routine, notes, community, alumni and question bank.",
     image: "/images/campusbuddy.png",
     techStack: ["Laravel", "PHP", "MySQL", "Filament"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://campus-buddy-3r5i.onrender.com/",
+    githubUrl: "https://github.com/WashimAkram1134/Campus_Buddy",
     isFeatured: false
   },
   {
@@ -67,8 +67,8 @@ export const projects: Project[] = [
     description: "Rental marketplace for vehicles, apartments, electronics, furniture, books and more.",
     image: "/images/renthub.png",
     techStack: ["Laravel", "PHP", "MySQL", "REST API"],
-    liveUrl: "#",
-    githubUrl: "#",
+    liveUrl: "https://rent-hub-flax.vercel.app/",
+    githubUrl: "https://github.com/WashimAkram1134/Rent_Hub",
     isFeatured: false
   }
 ];

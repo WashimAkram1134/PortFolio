@@ -38,9 +38,9 @@ CREATE TABLE public.projects (
 
 -- Seed Projects
 INSERT INTO public.projects (title, description, image_url, tech_stack, live_url, github_url, is_featured, order_index) VALUES
-('AI-Based Crop Suitability (Ongoing)', 'Predicting crop suitability using GIS, Remote Sensing and Historical Agricultural Data.', '/images/ai based crop suitability.png', ARRAY['Python', 'ML', 'GIS', 'Remote Sensing'], '#', '#', true, 1),
-('CampusBuddy', 'A university collaboration platform with routine, notes, community, alumni and question bank.', '/images/campusbuddy.png', ARRAY['Laravel', 'PHP', 'MySQL', 'Filament'], '#', '#', false, 2),
-('RentHub', 'Rental marketplace for vehicles, apartments, electronics, furniture, books and more.', '/images/renthub.png', ARRAY['Laravel', 'PHP', 'MySQL', 'REST API'], '#', '#', false, 3);
+('CropOutlook', 'Predicting crop suitability using GIS, Remote Sensing and Historical Agricultural Data.', '/images/ai based crop suitability.png', ARRAY['Python', 'ML', 'GIS', 'Remote Sensing'], 'https://bangladesh-crop-outlook.vercel.app/', NULL, true, 1),
+('CampusBuddy', 'A university collaboration platform with routine, notes, community, alumni and question bank.', '/images/campusbuddy.png', ARRAY['Laravel', 'PHP', 'MySQL', 'Filament'], 'https://campus-buddy-3r5i.onrender.com/', 'https://github.com/WashimAkram1134/Campus_Buddy', false, 2),
+('RentHub', 'Rental marketplace for vehicles, apartments, electronics, furniture, books and more.', '/images/renthub.png', ARRAY['Laravel', 'PHP', 'MySQL', 'REST API'], 'https://rent-hub-flax.vercel.app/', 'https://github.com/WashimAkram1134/Rent_Hub', false, 3);
 
 -- 3. Create Research Publications Table
 CREATE TABLE public.research_publications (

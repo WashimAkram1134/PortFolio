@@ -72,10 +72,10 @@ export default function PortfolioUI({ skills, projects, publications }: { skills
         </div>
 
         <div className={styles.socialLinks}>
-          <Link href="https://github.com/WashimAkram1134" target="_blank" className={styles.socialIcon}>
+          <Link href="https://github.com/WashimAkram1134" target="_blank" rel="noopener noreferrer" className={styles.socialIcon}>
             <GithubIcon size={24} />
           </Link>
-          <Link href="https://www.linkedin.com/in/washim-akram-a60a72361/" target="_blank" className={styles.socialIcon}>
+          <Link href="https://www.linkedin.com/in/washim-akram-a60a72361/" target="_blank" rel="noopener noreferrer" className={styles.socialIcon}>
             <LinkedinIcon size={24} />
           </Link>
         </div>
@@ -106,7 +106,7 @@ export default function PortfolioUI({ skills, projects, publications }: { skills
               View Projects
             </button>
           </Link>
-          <a href="/resume.pdf" download="Washim_Akram_Resume.pdf" className={styles.secondaryBtn}>
+          <a href="/Washim_Akram__CV.pdf" download="Washim_Akram_CV.pdf" className={styles.secondaryBtn}>
             <Download size={20} />
             Download Resume
           </a>
@@ -161,7 +161,7 @@ export default function PortfolioUI({ skills, projects, publications }: { skills
             </div>
             Featured Projects
           </div>
-          <Link href="#" className={styles.viewAll}>
+          <Link href="https://github.com/WashimAkram1134?tab=repositories" target="_blank" rel="noopener noreferrer" className={styles.viewAll}>
             View All Projects <ArrowRight size={16} />
           </Link>
         </motion.div>
@@ -184,8 +184,16 @@ export default function PortfolioUI({ skills, projects, publications }: { skills
                   ))}
                 </div>
                 <div className={styles.projectLinks}>
-                  <Link href={project.live_url || "#"} className={styles.projectLink}>Live Demo <ArrowUpRight size={14}/></Link>
-                  <Link href={project.github_url || "#"} className={styles.projectLink}>GitHub <ArrowUpRight size={14}/></Link>
+                  {project.live_url && project.live_url !== "#" && (
+                    <Link href={project.live_url} target="_blank" rel="noopener noreferrer" className={styles.projectLink}>
+                      Live Demo <ArrowUpRight size={14}/>
+                    </Link>
+                  )}
+                  {project.github_url && project.github_url !== "#" && (
+                    <Link href={project.github_url} target="_blank" rel="noopener noreferrer" className={styles.projectLink}>
+                      GitHub <ArrowUpRight size={14}/>
+                    </Link>
+                  )}
                 </div>
               </div>
             </motion.div>
@@ -212,9 +220,11 @@ export default function PortfolioUI({ skills, projects, publications }: { skills
                     </div>
                     <div className={styles.pubDetail}>Tech: {pub.tech}</div>
                     <div className={styles.pubDetail}>Metrics: {pub.metrics}</div>
-                    <Link href={pub.url || "#"} className={styles.projectLink} style={{marginTop: '1rem'}}>
-                      View Details <ArrowUpRight size={14}/>
-                    </Link>
+                    {pub.url && pub.url !== "#" && (
+                      <Link href={pub.url} target="_blank" rel="noopener noreferrer" className={styles.projectLink} style={{marginTop: '1rem'}}>
+                        View Details <ArrowUpRight size={14}/>
+                      </Link>
+                    )}
                   </div>
                 ))}
               </div>
@@ -239,7 +249,7 @@ export default function PortfolioUI({ skills, projects, publications }: { skills
               />
             </div>
 
-            <Link href="https://github.com/WashimAkram1134" target="_blank" className={styles.projectLink}>
+            <Link href="https://github.com/WashimAkram1134" target="_blank" rel="noopener noreferrer" className={styles.projectLink}>
               View GitHub Profile <ArrowUpRight size={14}/>
             </Link>
           </motion.div>
