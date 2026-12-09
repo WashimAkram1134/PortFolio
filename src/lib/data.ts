@@ -48,7 +48,7 @@ export const projects: Project[] = [
     image: "/images/ai based crop suitability.png",
     techStack: ["Python", "ML", "GIS", "Remote Sensing"],
     liveUrl: "https://bangladesh-crop-outlook.vercel.app/",
-    githubUrl: "",
+    githubUrl: "https://github.com/WashimAkram1134/Bangladesh_CropOutlook",
     isFeatured: true
   },
   {
@@ -82,10 +82,10 @@ export const publications: Publication[] = [
     url: "#"
   },
   {
-    title: "AI-Based Crop Suitability Prediction Using GIS and Remote Sensing",
+    title: "Pre-Season Crop Yield and Production Forecasting in Bangladesh Using Agricultural Records and Environmental Forecasts: An Integrated GIS-Based Decision Support System",
     status: "Completed",
     tech: "Python, Machine Learning, GIS, Remote Sensing",
     metrics: "Accuracy, Precision, Recall, F1-score, AUC",
-    url: "#"
+    url: "https://drive.google.com/file/d/1UZuAxktKvVIyBuhluEz-tvj4bj0dnfg4/view?usp=sharing"
   }
 ];

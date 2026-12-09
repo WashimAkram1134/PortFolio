@@ -45,7 +45,17 @@ export default async function Home() {
         is_featured: p.isFeatured
       }));
 
-  const publications = researchData && researchData.length > 0 ? researchData : fallbackPubs;
+  const publications = researchData && researchData.length > 0
+    ? researchData.map((pub, idx) => {
+        const fallback = fallbackPubs[idx];
+        const isOldCropPub = pub.title === "AI-Based Crop Suitability Prediction Using GIS and Remote Sensing";
+        return {
+          ...pub,
+          title: isOldCropPub && fallback ? fallback.title : pub.title,
+          url: pub.url && pub.url !== "#" ? pub.url : (fallback?.url || ""),
+        };
+      })
+    : fallbackPubs;
 
   return (
     <PortfolioUI 

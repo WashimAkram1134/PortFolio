@@ -38,7 +38,7 @@ CREATE TABLE public.projects (
 
 -- Seed Projects
 INSERT INTO public.projects (title, description, image_url, tech_stack, live_url, github_url, is_featured, order_index) VALUES
-('CropOutlook', 'Predicting crop suitability using GIS, Remote Sensing and Historical Agricultural Data.', '/images/ai based crop suitability.png', ARRAY['Python', 'ML', 'GIS', 'Remote Sensing'], 'https://bangladesh-crop-outlook.vercel.app/', NULL, true, 1),
+('CropOutlook', 'Predicting crop suitability using GIS, Remote Sensing and Historical Agricultural Data.', '/images/ai based crop suitability.png', ARRAY['Python', 'ML', 'GIS', 'Remote Sensing'], 'https://bangladesh-crop-outlook.vercel.app/', 'https://github.com/WashimAkram1134/Bangladesh_CropOutlook', true, 1),
 ('CampusBuddy', 'A university collaboration platform with routine, notes, community, alumni and question bank.', '/images/campusbuddy.png', ARRAY['Laravel', 'PHP', 'MySQL', 'Filament'], 'https://campus-buddy-3r5i.onrender.com/', 'https://github.com/WashimAkram1134/Campus_Buddy', false, 2),
 ('RentHub', 'Rental marketplace for vehicles, apartments, electronics, furniture, books and more.', '/images/renthub.png', ARRAY['Laravel', 'PHP', 'MySQL', 'REST API'], 'https://rent-hub-flax.vercel.app/', 'https://github.com/WashimAkram1134/Rent_Hub', false, 3);
 
@@ -55,7 +55,7 @@ CREATE TABLE public.research_publications (
 -- Seed Research
 INSERT INTO public.research_publications (title, status, tech, metrics, url) VALUES
 ('Object Detection in Adverse Weather Using YOLO and Explainable AI', 'Ongoing', 'YOLOv11, PyTorch, OpenCV, XAI', 'mAP50, Precision, Recall, F1-score', '#'),
-('AI-Based Crop Suitability Prediction Using GIS and Remote Sensing', 'Completed', 'Python, Machine Learning, GIS, Remote Sensing', 'Accuracy, Precision, Recall, F1-score, AUC', '#');
+('Pre-Season Crop Yield and Production Forecasting in Bangladesh Using Agricultural Records and Environmental Forecasts: An Integrated GIS-Based Decision Support System', 'Completed', 'Python, Machine Learning, GIS, Remote Sensing', 'Accuracy, Precision, Recall, F1-score, AUC', 'https://drive.google.com/file/d/1UZuAxktKvVIyBuhluEz-tvj4bj0dnfg4/view?usp=sharing');
 
 -- Set up Row Level Security (RLS) so anyone can read this public data
 ALTER TABLE public.skills ENABLE ROW LEVEL SECURITY;
